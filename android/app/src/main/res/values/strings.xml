@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">aRNdemo</string>
+    <!-- 手动保持与app.json的displayName一致 -->
+    <string name="app_name">新的名称</string>
 </resources>
